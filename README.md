@@ -1,0 +1,2 @@
+# apk-build-sana_mlsqat_watsab_almthrka_aldhky_sticker_studio_pro-mx4i60e4
+Temporary Capacitor Android APK Build Repository
