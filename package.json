@@ -1,0 +1,25 @@
+{
+  "name": "com-apkpro-sana_mlsqat_watsab_almthrka_aldhky_sticker_studio_pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android Capacitor wrapper for صانع ملصقات واتساب المتحركة الذكي | Sticker Studio Pro",
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/browser": "^6.0.0",
+    "@capacitor/camera": "^6.0.0",
+    "@capacitor/clipboard": "^6.0.0",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/device": "^6.0.0",
+    "@capacitor/filesystem": "^6.0.0",
+    "@capacitor/geolocation": "^6.0.0",
+    "@capacitor/share": "^6.0.0",
+    "@capacitor/toast": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

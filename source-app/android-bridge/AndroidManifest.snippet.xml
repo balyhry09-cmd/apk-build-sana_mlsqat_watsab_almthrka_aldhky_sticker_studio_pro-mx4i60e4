@@ -1,0 +1,13 @@
+<!-- Add inside <manifest> in android/app/src/main/AndroidManifest.xml -->
+<queries>
+    <package android:name="com.whatsapp" />
+    <package android:name="com.whatsapp.w4b" />
+</queries>
+
+<!-- Add inside <application> in android/app/src/main/AndroidManifest.xml -->
+<provider
+    android:name="com.stickerstudiopro.app.StickerContentProvider"
+    android:authorities="${applicationId}.stickercontentprovider"
+    android:enabled="true"
+    android:exported="true"
+    android:readPermission="com.whatsapp.sticker.READ" />

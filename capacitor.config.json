@@ -1,0 +1,14 @@
+{
+  "appId": "com.apkpro.sana_mlsqat_watsab_almthrka_aldhky_sticker_studio_pro",
+  "appName": "صانع ملصقات واتساب المتحركة الذكي | Sticker Studio Pro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

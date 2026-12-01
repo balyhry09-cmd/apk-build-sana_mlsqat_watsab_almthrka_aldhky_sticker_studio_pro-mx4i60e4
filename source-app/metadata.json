@@ -1,0 +1,6 @@
+{
+  "name": "صانع ملصقات واتساب المتحركة الذكي — Sticker Studio Pro",
+  "description": "تطبيق عربي متكامل لصناعة ملصقات واتساب الثابتة والمتحركة بالذكاء الاصطناعي مع إزالة الخلفية وقص الفيديو ومكتبة GIF والمشاركة المباشرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
